@@ -41,3 +41,16 @@ A microcontroller or stepper motor controller can be used to activate the drive 
 * The transmitting end consists of push buttons which are used for sending commands to the receiver for controlling the movement of the robot in forward, backward, left or right directions. The receiving end consists of four motors that are interfaced to the microcontroller. Among these four motors, two motors are used for arm and gripper movement of the robotic arm kit and the other two motors are used for the robotic vehicle movement.
 
 * This radio frequency transmitter acts as RF remote control; this RF technology with proper antenna can be used over a range of 200 meters (advantage of adequate range up to 200 meters). The receiver circuit decodes the encoded data received from the transmitter (which is given by the robotic arm controlling person or controller) before feeding it to another microcontroller for driving DC motors through motor-driver IC to perform the necessary operation. The main advantage of this robotic arm is its soft catching arm that is designed to avoid extra pressure on the suspected object for safety reasons.
+
+      Table 1: Information collected from various sources
+**SL.NO|**Component/Part used|**Mechanism of part|Link
+-------|---------------------|-------------------|----
+1 | Aurdino mega | Programming the given task that is to be performed | https://www.arduino.cc/en/Guide/ArduinoMega2560
+2 | stepper motor | Movement of the robotic arm with precise angular movements | https://learn.adafruit.com/all-about-stepper-motors/what-is-a-stepper-motor
+3 | Electromagnets | Scan the coins or tokens and identify them | https://en.wikipedia.org/wiki/Electromagnet
+4 | DC motor | Helps in movement of robotic arm | https://en.wikipedia.org/wiki/DC_motor
+5 | Motion sensors | Move the robotic arm to specific area | https://www.safewise.com/resources/motion-sensor-guide/
+6 | Containers | Store the given food material | https://en.wikipedia.org/wiki/Container
+7 | Connecting cables | Make the necessary connection between components | https://buddymantra.in/connecting-wires/
+
+### REFERENCES:
