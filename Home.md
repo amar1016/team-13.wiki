@@ -23,3 +23,7 @@ The Arduino Mega 2560 is a micro-controller board based on the ATmega2560. It ha
 This DC Motor – 30RPM – 12Volts can be used in all-terrain robots and a variety of robotic applications. These motors have a 3 mm threaded drill hole in the middle of the shaft thus making it simple to connect it to the wheels or any other mechanical assembly.These DC Geared motors with robust metal/Plastic gearbox for heavy-duty applications, available in the wide RPM range and ideally suited for robotics and industrial applications.
 
 ![](https://www.electronicscomp.com/image/cache/catalog/dc-geared-motor-center-shaft-white-gearbox-228x228.jpg)
+
+* Stepper motor
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/28BYJ-48_unipolar_stepper_motor_with_ULN2003_driver.jpg/440px-28BYJ-48_unipolar_stepper_motor_with_ULN2003_driver.jpg)
