@@ -17,3 +17,9 @@ The catering service is facing shortage of labours for serving food for a weddin
 The Arduino Mega 2560 is a micro-controller board based on the ATmega2560. It has 54 digital input/output pins (of which 15 can be used as PWM outputs), 16 analog inputs, 4 UARTs (hardware serial ports), a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header, and a reset button. It contains everything needed to support the micro-controller; simply connect it to a computer with a USB cable or power it with a AC-to-DC adapter or battery to get started.
 
 ![](https://5.imimg.com/data5/AT/EQ/MY-43948449/arduino-mega2560-r3-new-version-500x500.png)
+
+* DC geared motor
+
+This DC Motor – 30RPM – 12Volts can be used in all-terrain robots and a variety of robotic applications. These motors have a 3 mm threaded drill hole in the middle of the shaft thus making it simple to connect it to the wheels or any other mechanical assembly.These DC Geared motors with robust metal/Plastic gearbox for heavy-duty applications, available in the wide RPM range and ideally suited for robotics and industrial applications.
+
+![](https://www.electronicscomp.com/image/cache/catalog/dc-geared-motor-center-shaft-white-gearbox-228x228.jpg)
