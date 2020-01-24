@@ -43,7 +43,7 @@ A microcontroller or stepper motor controller can be used to activate the drive 
 * This radio frequency transmitter acts as RF remote control; this RF technology with proper antenna can be used over a range of 200 meters (advantage of adequate range up to 200 meters). The receiver circuit decodes the encoded data received from the transmitter (which is given by the robotic arm controlling person or controller) before feeding it to another microcontroller for driving DC motors through motor-driver IC to perform the necessary operation. The main advantage of this robotic arm is its soft catching arm that is designed to avoid extra pressure on the suspected object for safety reasons.
 
       Table 1: Information collected from various sources
-**SL.NO|**Component/Part used|**Mechanism of part|Link
+SL.NO|Component/Part used|Mechanism of part|Link
 -------|---------------------|-------------------|----
 1 | Aurdino mega | Programming the given task that is to be performed | https://www.arduino.cc/en/Guide/ArduinoMega2560
 2 | stepper motor | Movement of the robotic arm with precise angular movements | https://learn.adafruit.com/all-about-stepper-motors/what-is-a-stepper-motor
