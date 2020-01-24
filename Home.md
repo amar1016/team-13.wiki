@@ -54,3 +54,6 @@ A microcontroller or stepper motor controller can be used to activate the drive 
 7 | Connecting cables | Make the necessary connection between components | https://buddymantra.in/connecting-wires/
 
 ### REFERENCES:
+[1] https://www.youtube.com/watch?v=vyLI3OA0-J4
+
+[2] https://www.instructables.com/id/ROBOTIC-ARM-Arduino-Controlled/
