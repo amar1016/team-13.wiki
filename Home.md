@@ -1,4 +1,4 @@
-### Gathering Pertinent Information
+![](https://github.com/amar1016/team-13/blob/master/15804626014464695261915529661892.jpg)### Gathering Pertinent Information
 
 ### Need statement :
 Annapoorna catering services wants an automatic food catering bot for a wedding function due to shortage of labours.
