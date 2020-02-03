@@ -9,3 +9,7 @@ Sl.no| Functions
 
 ### Function tree
 
+Concepts|Objectives|Score|just|
+
+
+
